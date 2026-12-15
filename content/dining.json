@@ -1,0 +1,16 @@
+{
+  "eyebrow": "04 / Gastronómia",
+  "heading": "Chuť hôr. Poctivá kuchyňa.",
+  "description": "Ráno s vôňou čerstvého pečiva, večer pri pohári vína. Moderná interpretácia slovenskej kuchyne v atmosfére dreva, kameňa a horskej panorámy.",
+  "image": "/assets/images/restaurant.webp",
+  "hours_1": "07:00 – 10:30",
+  "hours_2": "17:30 – 21:30",
+  "dish_1": "Krém z lesných húb",
+  "price_1": "9 €",
+  "dish_2": "Pstruh na masle, zemiakové pyré",
+  "price_2": "24 €",
+  "dish_3": "Hovädzie líčka, koreňová zelenina",
+  "price_3": "29 €",
+  "dish_4": "Domáce buchty s lesným ovocím",
+  "price_4": "10 €"
+}

@@ -1,0 +1,11 @@
+(()=>{const D=window.VELORA_CONTENT;if(!D)return; const initial=window.VELORA_INITIAL||{};
+for(const [g,k,sel,i,attr] of window.VELORA_BINDINGS||[]){const node=document.querySelectorAll(sel)[i],v=D[g]?.[k];if(!node||v==null)continue;if(attr){if(attr==='src'||attr==='href'||attr==='data-original'){const t=String(v);if(!/^(https?:\/\/|\/|assets\/)/i.test(t))continue;}node.setAttribute(attr,String(v));}else if(v!==initial[g]?.[k]){node.textContent=String(v);}}
+const r=D.rooms;const keys=['forest','peak','suite'];keys.forEach((k,i)=>{const tile=document.querySelectorAll('.room-tile')[i];tile.querySelector('.room-bottom strong').textContent=r[k+'_price']+' €';tile.querySelector('img').alt=r[k+'_name'];const opt=document.querySelector('#reserve-form select[name=room] option[value='+k+']');opt.textContent=r[k+'_name']+' – '+r[k+'_price']+' €/noc';});
+// Keep gallery opening for each specific photo consistent even if CMS replaces it independently.
+for(const b of document.querySelectorAll('[data-gallery-open]')){const im=b.querySelector('img');if(im)b.dataset.detailSrc=im.src;}
+for(const [i,b] of [...document.querySelectorAll('.gallery button')].entries()){b.querySelector('img').alt=D.gallery['title_'+(i+1)];}
+for(const [i,c] of [...document.querySelectorAll('.dest-card')].entries()){const k='d'+(i+1)+'_';c.dataset.cats=D.destinations[k+'categories'].join(' ');c.querySelector('img').alt=D.destinations[k+'title'];c.querySelector('.dest-credit a').href=c.querySelector('.dest-visual').href;}
+for(const n of document.querySelectorAll('.brandname'))n.textContent=D.hero.brand;for(const n of document.querySelectorAll('.brand small'))n.textContent=D.hero.subtitle;
+const W=D.seasons;function season(k){return {tag:W[k+'_tag'],eyebrow:W[k+'_eyebrow'],title:W[k+'_title'],text:W[k+'_text'],items:W[k+'_items'],src:W[k+'_image']}}window.VELORA_SEASONS={winter:season('winter'),summer:season('summer')};
+const w=window.VELORA_SEASONS.winter;document.querySelector('#season-img').src=w.src;for(const k of ['tag','eyebrow','title','text'])document.querySelector('#season-'+k).textContent=w[k];document.querySelector('#experience').replaceChildren(...w.items.map(x=>{let l=document.createElement('li');l.textContent=x+' ';let a=document.createElement('span');a.textContent='↗';l.append(a);return l}));
+})();

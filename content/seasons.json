@@ -1,0 +1,25 @@
+{
+  "eyebrow": "05 / Objavte Vysoké Tatry",
+  "heading": "Každé ročné obdobie. Iný príbeh.",
+  "description": "Vyberte si atmosféru, ktorá vám je najbližšia. Hory majú čo ponúknuť v každom období.",
+  "winter_tag": "ZIMNÁ ATMOSFÉRA",
+  "winter_eyebrow": "Zimný únik",
+  "winter_title": "Hory pod snehom.",
+  "winter_text": "Snehové rána, zimná krajina a návrat do tepla hotela. Doprajte si pobyt vo vlastnom tempe.",
+  "winter_items": [
+    "Lyžovanie",
+    "Zimné prechádzky",
+    "Wellness po dni v horách"
+  ],
+  "winter_image": "/assets/images/winter.webp",
+  "summer_tag": "LETNÁ A JESENNÁ ATMOSFÉRA",
+  "summer_eyebrow": "Čas na objavovanie",
+  "summer_title": "Hory plné života.",
+  "summer_text": "Dlhšie dni, horský vzduch a farebné lesy. Objavujte krásu tatranskej prírody počas teplejších mesiacov.",
+  "summer_items": [
+    "Turistika po otvorených chodníkoch",
+    "Horské výhľady",
+    "Oddych na terase"
+  ],
+  "summer_image": "/assets/images/hero.webp"
+}

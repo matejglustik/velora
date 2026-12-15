@@ -1,0 +1,731 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB/velora
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+media_folder: assets/images
+public_folder: /assets/images
+locale: en
+collections:
+- name: website
+  label: VELORA – obsah webu
+  files:
+  - name: hero
+    label: Úvod a značka
+    file: content/hero.json
+    format: json
+    fields:
+    - label: Názov hotela
+      name: brand
+      widget: string
+    - label: Podnadpis značky
+      name: subtitle
+      widget: string
+    - label: Lokalita
+      name: eyebrow
+      widget: string
+    - label: Hlavný slogan
+      name: heading
+      widget: string
+    - label: Úvodný text
+      name: description
+      widget: text
+    - label: Hlavná fotografia
+      name: image
+      widget: image
+    - label: Popis fotografie
+      name: image_alt
+      widget: string
+    - label: Hlavné tlačidlo
+      name: button
+      widget: string
+  - name: intro
+    label: O hoteli
+    file: content/intro.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Fotografia salónika
+      name: image
+      widget: image
+  - name: rooms
+    label: Izby a ceny
+    file: content/rooms.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Izba 1 – názov
+      name: forest_name
+      widget: string
+    - label: Izba 1 – označenie
+      name: forest_kicker
+      widget: string
+    - label: Izba 1 – vybavenie
+      name: forest_description
+      widget: text
+    - label: Izba 1 – cena za noc (€)
+      name: forest_price
+      widget: number
+      value_type: int
+      min: 1
+    - label: Izba 1 – kapacita
+      name: forest_capacity
+      widget: number
+      value_type: int
+      min: 1
+      max: 4
+    - label: Izba 1 – fotografia
+      name: forest_image
+      widget: image
+    - label: Izba 2 – názov
+      name: peak_name
+      widget: string
+    - label: Izba 2 – označenie
+      name: peak_kicker
+      widget: string
+    - label: Izba 2 – vybavenie
+      name: peak_description
+      widget: text
+    - label: Izba 2 – cena za noc (€)
+      name: peak_price
+      widget: number
+      value_type: int
+      min: 1
+    - label: Izba 2 – kapacita
+      name: peak_capacity
+      widget: number
+      value_type: int
+      min: 1
+      max: 4
+    - label: Izba 2 – fotografia
+      name: peak_image
+      widget: image
+    - label: Izba 3 – názov
+      name: suite_name
+      widget: string
+    - label: Izba 3 – označenie
+      name: suite_kicker
+      widget: string
+    - label: Izba 3 – vybavenie
+      name: suite_description
+      widget: text
+    - label: Izba 3 – cena za noc (€)
+      name: suite_price
+      widget: number
+      value_type: int
+      min: 1
+    - label: Izba 3 – kapacita
+      name: suite_capacity
+      widget: number
+      value_type: int
+      min: 1
+      max: 4
+    - label: Izba 3 – fotografia
+      name: suite_image
+      widget: image
+  - name: wellness
+    label: Wellness a spa
+    file: content/wellness.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Služba 1 – názov
+      name: title_1
+      widget: string
+    - label: Služba 1 – popis
+      name: text_1
+      widget: text
+    - label: Služba 1 – fotografia
+      name: image_1
+      widget: image
+    - label: Služba 2 – názov
+      name: title_2
+      widget: string
+    - label: Služba 2 – popis
+      name: text_2
+      widget: text
+    - label: Služba 2 – fotografia
+      name: image_2
+      widget: image
+    - label: Služba 3 – názov
+      name: title_3
+      widget: string
+    - label: Služba 3 – popis
+      name: text_3
+      widget: text
+    - label: Služba 3 – fotografia
+      name: image_3
+      widget: image
+  - name: dining
+    label: Reštaurácia a menu
+    file: content/dining.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Fotografia reštaurácie
+      name: image
+      widget: image
+    - label: Raňajky – čas
+      name: hours_1
+      widget: string
+    - label: Večera – čas
+      name: hours_2
+      widget: string
+    - label: Jedlo 1
+      name: dish_1
+      widget: string
+    - label: Jedlo 1 – cena
+      name: price_1
+      widget: string
+    - label: Jedlo 2
+      name: dish_2
+      widget: string
+    - label: Jedlo 2 – cena
+      name: price_2
+      widget: string
+    - label: Jedlo 3
+      name: dish_3
+      widget: string
+    - label: Jedlo 3 – cena
+      name: price_3
+      widget: string
+    - label: Jedlo 4
+      name: dish_4
+      widget: string
+    - label: Jedlo 4 – cena
+      name: price_4
+      widget: string
+  - name: seasons
+    label: Ročné obdobia
+    file: content/seasons.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Zima – štítok
+      name: winter_tag
+      widget: string
+    - label: Zima – malý nadpis
+      name: winter_eyebrow
+      widget: string
+    - label: Zima – nadpis
+      name: winter_title
+      widget: string
+    - label: Zima – text
+      name: winter_text
+      widget: text
+    - label: Zima – aktivity
+      name: winter_items
+      widget: list
+    - label: Zima – fotografia
+      name: winter_image
+      widget: image
+    - label: Leto – štítok
+      name: summer_tag
+      widget: string
+    - label: Leto – malý nadpis
+      name: summer_eyebrow
+      widget: string
+    - label: Leto – nadpis
+      name: summer_title
+      widget: string
+    - label: Leto – text
+      name: summer_text
+      widget: text
+    - label: Leto – aktivity
+      name: summer_items
+      widget: list
+    - label: Leto – fotografia
+      name: summer_image
+      widget: image
+  - name: gallery
+    label: Galéria
+    file: content/gallery.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Fotografia 1
+      name: photo_1
+      widget: image
+    - label: Fotografia 1 – názov
+      name: title_1
+      widget: string
+    - label: Fotografia 1 – kategória
+      name: label_1
+      widget: string
+    - label: Fotografia 2
+      name: photo_2
+      widget: image
+    - label: Fotografia 2 – názov
+      name: title_2
+      widget: string
+    - label: Fotografia 2 – kategória
+      name: label_2
+      widget: string
+    - label: Fotografia 3
+      name: photo_3
+      widget: image
+    - label: Fotografia 3 – názov
+      name: title_3
+      widget: string
+    - label: Fotografia 3 – kategória
+      name: label_3
+      widget: string
+    - label: Fotografia 4
+      name: photo_4
+      widget: image
+    - label: Fotografia 4 – názov
+      name: title_4
+      widget: string
+    - label: Fotografia 4 – kategória
+      name: label_4
+      widget: string
+    - label: Fotografia 5
+      name: photo_5
+      widget: image
+    - label: Fotografia 5 – názov
+      name: title_5
+      widget: string
+    - label: Fotografia 5 – kategória
+      name: label_5
+      widget: string
+    - label: Fotografia 6
+      name: photo_6
+      widget: image
+    - label: Fotografia 6 – názov
+      name: title_6
+      widget: string
+    - label: Fotografia 6 – kategória
+      name: label_6
+      widget: string
+    - label: Fotografia 7
+      name: photo_7
+      widget: image
+    - label: Fotografia 7 – názov
+      name: title_7
+      widget: string
+    - label: Fotografia 7 – kategória
+      name: label_7
+      widget: string
+    - label: Fotografia 8
+      name: photo_8
+      widget: image
+    - label: Fotografia 8 – názov
+      name: title_8
+      widget: string
+    - label: Fotografia 8 – kategória
+      name: label_8
+      widget: string
+    - label: Fotografia 9
+      name: photo_9
+      widget: image
+    - label: Fotografia 9 – názov
+      name: title_9
+      widget: string
+    - label: Fotografia 9 – kategória
+      name: label_9
+      widget: string
+  - name: destinations
+    label: Atrakcie v okolí
+    file: content/destinations.json
+    format: json
+    fields:
+    - label: Nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: 1. Názov
+      name: d1_title
+      widget: string
+    - label: 1. Popis
+      name: d1_description
+      widget: text
+    - label: 1. Typ zážitku
+      name: d1_type
+      widget: string
+    - label: 1. URL fotografie / vlastná fotografia
+      name: d1_image
+      widget: image
+    - label: 1. URL záložnej fotografie
+      name: d1_original
+      widget: string
+    - label: 1. Zdroj fotografie
+      name: d1_source
+      widget: string
+    - label: 1. Odkaz na mapu
+      name: d1_map
+      widget: string
+    - label: 1. Autor fotografie
+      name: d1_author
+      widget: string
+    - label: 1. Licencia
+      name: d1_license
+      widget: string
+    - label: 1. Odkaz licencie
+      name: d1_license_url
+      widget: string
+    - label: 1. Kategórie
+      name: d1_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 2. Názov
+      name: d2_title
+      widget: string
+    - label: 2. Popis
+      name: d2_description
+      widget: text
+    - label: 2. Typ zážitku
+      name: d2_type
+      widget: string
+    - label: 2. URL fotografie / vlastná fotografia
+      name: d2_image
+      widget: image
+    - label: 2. URL záložnej fotografie
+      name: d2_original
+      widget: string
+    - label: 2. Zdroj fotografie
+      name: d2_source
+      widget: string
+    - label: 2. Odkaz na mapu
+      name: d2_map
+      widget: string
+    - label: 2. Autor fotografie
+      name: d2_author
+      widget: string
+    - label: 2. Licencia
+      name: d2_license
+      widget: string
+    - label: 2. Odkaz licencie
+      name: d2_license_url
+      widget: string
+    - label: 2. Kategórie
+      name: d2_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 3. Názov
+      name: d3_title
+      widget: string
+    - label: 3. Popis
+      name: d3_description
+      widget: text
+    - label: 3. Typ zážitku
+      name: d3_type
+      widget: string
+    - label: 3. URL fotografie / vlastná fotografia
+      name: d3_image
+      widget: image
+    - label: 3. URL záložnej fotografie
+      name: d3_original
+      widget: string
+    - label: 3. Zdroj fotografie
+      name: d3_source
+      widget: string
+    - label: 3. Odkaz na mapu
+      name: d3_map
+      widget: string
+    - label: 3. Autor fotografie
+      name: d3_author
+      widget: string
+    - label: 3. Licencia
+      name: d3_license
+      widget: string
+    - label: 3. Odkaz licencie
+      name: d3_license_url
+      widget: string
+    - label: 3. Kategórie
+      name: d3_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 4. Názov
+      name: d4_title
+      widget: string
+    - label: 4. Popis
+      name: d4_description
+      widget: text
+    - label: 4. Typ zážitku
+      name: d4_type
+      widget: string
+    - label: 4. URL fotografie / vlastná fotografia
+      name: d4_image
+      widget: image
+    - label: 4. URL záložnej fotografie
+      name: d4_original
+      widget: string
+    - label: 4. Zdroj fotografie
+      name: d4_source
+      widget: string
+    - label: 4. Odkaz na mapu
+      name: d4_map
+      widget: string
+    - label: 4. Autor fotografie
+      name: d4_author
+      widget: string
+    - label: 4. Licencia
+      name: d4_license
+      widget: string
+    - label: 4. Odkaz licencie
+      name: d4_license_url
+      widget: string
+    - label: 4. Kategórie
+      name: d4_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 5. Názov
+      name: d5_title
+      widget: string
+    - label: 5. Popis
+      name: d5_description
+      widget: text
+    - label: 5. Typ zážitku
+      name: d5_type
+      widget: string
+    - label: 5. URL fotografie / vlastná fotografia
+      name: d5_image
+      widget: image
+    - label: 5. URL záložnej fotografie
+      name: d5_original
+      widget: string
+    - label: 5. Zdroj fotografie
+      name: d5_source
+      widget: string
+    - label: 5. Odkaz na mapu
+      name: d5_map
+      widget: string
+    - label: 5. Autor fotografie
+      name: d5_author
+      widget: string
+    - label: 5. Licencia
+      name: d5_license
+      widget: string
+    - label: 5. Odkaz licencie
+      name: d5_license_url
+      widget: string
+    - label: 5. Kategórie
+      name: d5_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 6. Názov
+      name: d6_title
+      widget: string
+    - label: 6. Popis
+      name: d6_description
+      widget: text
+    - label: 6. Typ zážitku
+      name: d6_type
+      widget: string
+    - label: 6. URL fotografie / vlastná fotografia
+      name: d6_image
+      widget: image
+    - label: 6. URL záložnej fotografie
+      name: d6_original
+      widget: string
+    - label: 6. Zdroj fotografie
+      name: d6_source
+      widget: string
+    - label: 6. Odkaz na mapu
+      name: d6_map
+      widget: string
+    - label: 6. Autor fotografie
+      name: d6_author
+      widget: string
+    - label: 6. Licencia
+      name: d6_license
+      widget: string
+    - label: 6. Odkaz licencie
+      name: d6_license_url
+      widget: string
+    - label: 6. Kategórie
+      name: d6_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 7. Názov
+      name: d7_title
+      widget: string
+    - label: 7. Popis
+      name: d7_description
+      widget: text
+    - label: 7. Typ zážitku
+      name: d7_type
+      widget: string
+    - label: 7. URL fotografie / vlastná fotografia
+      name: d7_image
+      widget: image
+    - label: 7. URL záložnej fotografie
+      name: d7_original
+      widget: string
+    - label: 7. Zdroj fotografie
+      name: d7_source
+      widget: string
+    - label: 7. Odkaz na mapu
+      name: d7_map
+      widget: string
+    - label: 7. Autor fotografie
+      name: d7_author
+      widget: string
+    - label: 7. Licencia
+      name: d7_license
+      widget: string
+    - label: 7. Odkaz licencie
+      name: d7_license_url
+      widget: string
+    - label: 7. Kategórie
+      name: d7_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+    - label: 8. Názov
+      name: d8_title
+      widget: string
+    - label: 8. Popis
+      name: d8_description
+      widget: text
+    - label: 8. Typ zážitku
+      name: d8_type
+      widget: string
+    - label: 8. URL fotografie / vlastná fotografia
+      name: d8_image
+      widget: image
+    - label: 8. URL záložnej fotografie
+      name: d8_original
+      widget: string
+    - label: 8. Zdroj fotografie
+      name: d8_source
+      widget: string
+    - label: 8. Odkaz na mapu
+      name: d8_map
+      widget: string
+    - label: 8. Autor fotografie
+      name: d8_author
+      widget: string
+    - label: 8. Licencia
+      name: d8_license
+      widget: string
+    - label: 8. Odkaz licencie
+      name: d8_license_url
+      widget: string
+    - label: 8. Kategórie
+      name: d8_categories
+      widget: select
+      multiple: true
+      options:
+      - label: Leto
+        value: summer
+      - label: Zima
+        value: winter
+      - label: Relax
+        value: relax
+  - name: footer
+    label: Záverečná sekcia
+    file: content/footer.json
+    format: json
+    fields:
+    - label: Malý nadpis
+      name: eyebrow
+      widget: string
+    - label: Hlavný nadpis
+      name: heading
+      widget: string
+    - label: Popis
+      name: description
+      widget: text
+    - label: Tlačidlo rezervácie
+      name: button
+      widget: string

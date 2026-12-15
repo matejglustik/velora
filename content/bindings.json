@@ -1,0 +1,1206 @@
+[
+  [
+    "hero",
+    "brand",
+    ".brandname",
+    0,
+    null
+  ],
+  [
+    "hero",
+    "subtitle",
+    ".brand small",
+    0,
+    null
+  ],
+  [
+    "hero",
+    "eyebrow",
+    ".hero .eyebrow",
+    0,
+    null
+  ],
+  [
+    "hero",
+    "heading",
+    ".hero h1",
+    0,
+    null
+  ],
+  [
+    "hero",
+    "description",
+    ".hero p",
+    0,
+    null
+  ],
+  [
+    "hero",
+    "image",
+    ".hero-photo",
+    0,
+    "src"
+  ],
+  [
+    "hero",
+    "image_alt",
+    ".hero-photo",
+    0,
+    "alt"
+  ],
+  [
+    "hero",
+    "button",
+    ".hero .actions .btn",
+    0,
+    null
+  ],
+  [
+    "intro",
+    "eyebrow",
+    ".intro .eyebrow",
+    0,
+    null
+  ],
+  [
+    "intro",
+    "heading",
+    ".intro h2",
+    0,
+    null
+  ],
+  [
+    "intro",
+    "description",
+    ".intro p",
+    0,
+    null
+  ],
+  [
+    "intro",
+    "image",
+    ".intro img",
+    0,
+    "src"
+  ],
+  [
+    "rooms",
+    "eyebrow",
+    "#izby .eyebrow",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "heading",
+    "#izby h2",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "description",
+    "#izby p",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "forest_name",
+    ".room-tile:nth-child(1) h3",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "forest_kicker",
+    ".room-tile:nth-child(1) .room-kicker",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "forest_description",
+    ".room-tile:nth-child(1) p",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "forest_image",
+    ".room-tile:nth-child(1) img",
+    0,
+    "src"
+  ],
+  [
+    "rooms",
+    "peak_name",
+    ".room-tile:nth-child(2) h3",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "peak_kicker",
+    ".room-tile:nth-child(2) .room-kicker",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "peak_description",
+    ".room-tile:nth-child(2) p",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "peak_image",
+    ".room-tile:nth-child(2) img",
+    0,
+    "src"
+  ],
+  [
+    "rooms",
+    "suite_name",
+    ".room-tile:nth-child(3) h3",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "suite_kicker",
+    ".room-tile:nth-child(3) .room-kicker",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "suite_description",
+    ".room-tile:nth-child(3) p",
+    0,
+    null
+  ],
+  [
+    "rooms",
+    "suite_image",
+    ".room-tile:nth-child(3) img",
+    0,
+    "src"
+  ],
+  [
+    "wellness",
+    "eyebrow",
+    "#wellness .eyebrow",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "heading",
+    "#wellness h2",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "description",
+    "#wellness p",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "title_1",
+    ".spa-row:nth-child(1) strong",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "text_1",
+    ".spa-row:nth-child(1) p",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "image_1",
+    ".spa-shot:nth-child(1) img",
+    0,
+    "src"
+  ],
+  [
+    "wellness",
+    "title_2",
+    ".spa-row:nth-child(2) strong",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "text_2",
+    ".spa-row:nth-child(2) p",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "image_2",
+    ".spa-shot:nth-child(2) img",
+    0,
+    "src"
+  ],
+  [
+    "wellness",
+    "title_3",
+    ".spa-row:nth-child(3) strong",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "text_3",
+    ".spa-row:nth-child(3) p",
+    0,
+    null
+  ],
+  [
+    "wellness",
+    "image_3",
+    ".spa-shot:nth-child(3) img",
+    0,
+    "src"
+  ],
+  [
+    "dining",
+    "eyebrow",
+    "#gastronomia .eyebrow",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "heading",
+    "#gastronomia h2",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "description",
+    "#gastronomia p",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "image",
+    ".dining-picture img",
+    0,
+    "src"
+  ],
+  [
+    "dining",
+    "hours_1",
+    ".dining-hours strong",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "hours_2",
+    ".dining-hours strong",
+    1,
+    null
+  ],
+  [
+    "dining",
+    "dish_1",
+    ".menu-item span",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "price_1",
+    ".menu-item strong",
+    0,
+    null
+  ],
+  [
+    "dining",
+    "dish_2",
+    ".menu-item span",
+    1,
+    null
+  ],
+  [
+    "dining",
+    "price_2",
+    ".menu-item strong",
+    1,
+    null
+  ],
+  [
+    "dining",
+    "dish_3",
+    ".menu-item span",
+    2,
+    null
+  ],
+  [
+    "dining",
+    "price_3",
+    ".menu-item strong",
+    2,
+    null
+  ],
+  [
+    "dining",
+    "dish_4",
+    ".menu-item span",
+    3,
+    null
+  ],
+  [
+    "dining",
+    "price_4",
+    ".menu-item strong",
+    3,
+    null
+  ],
+  [
+    "seasons",
+    "eyebrow",
+    "#zazitky .eyebrow",
+    0,
+    null
+  ],
+  [
+    "seasons",
+    "heading",
+    "#zazitky h2",
+    0,
+    null
+  ],
+  [
+    "seasons",
+    "description",
+    "#zazitky p",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "eyebrow",
+    "#galeria .eyebrow",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "heading",
+    "#galeria h2",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "description",
+    "#galeria p",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_1",
+    ".gallery button:nth-child(1) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_1",
+    ".gallery button:nth-child(1) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_1",
+    ".gallery button:nth-child(1) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_2",
+    ".gallery button:nth-child(2) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_2",
+    ".gallery button:nth-child(2) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_2",
+    ".gallery button:nth-child(2) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_3",
+    ".gallery button:nth-child(3) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_3",
+    ".gallery button:nth-child(3) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_3",
+    ".gallery button:nth-child(3) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_4",
+    ".gallery button:nth-child(4) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_4",
+    ".gallery button:nth-child(4) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_4",
+    ".gallery button:nth-child(4) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_5",
+    ".gallery button:nth-child(5) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_5",
+    ".gallery button:nth-child(5) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_5",
+    ".gallery button:nth-child(5) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_6",
+    ".gallery button:nth-child(6) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_6",
+    ".gallery button:nth-child(6) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_6",
+    ".gallery button:nth-child(6) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_7",
+    ".gallery button:nth-child(7) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_7",
+    ".gallery button:nth-child(7) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_7",
+    ".gallery button:nth-child(7) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_8",
+    ".gallery button:nth-child(8) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_8",
+    ".gallery button:nth-child(8) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_8",
+    ".gallery button:nth-child(8) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "photo_9",
+    ".gallery button:nth-child(9) img",
+    0,
+    "src"
+  ],
+  [
+    "gallery",
+    "title_9",
+    ".gallery button:nth-child(9) .gallery-label b",
+    0,
+    null
+  ],
+  [
+    "gallery",
+    "label_9",
+    ".gallery button:nth-child(9) .gallery-label small",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "heading",
+    "#okolie h2",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "description",
+    "#okolie p",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_title",
+    ".dest-card h3",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_description",
+    ".dest-card p",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_type",
+    ".dest-type",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_image",
+    ".dest-card img",
+    0,
+    "src"
+  ],
+  [
+    "destinations",
+    "d1_original",
+    ".dest-card img",
+    0,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d1_source",
+    ".dest-visual",
+    0,
+    "href"
+  ],
+  [
+    "destinations",
+    "d1_map",
+    ".dest-route",
+    0,
+    "href"
+  ],
+  [
+    "destinations",
+    "d1_author",
+    ".dest-credit a:first-of-type",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_license",
+    ".dest-credit a:nth-of-type(2)",
+    0,
+    null
+  ],
+  [
+    "destinations",
+    "d1_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    0,
+    "href"
+  ],
+  [
+    "destinations",
+    "d2_title",
+    ".dest-card h3",
+    1,
+    null
+  ],
+  [
+    "destinations",
+    "d2_description",
+    ".dest-card p",
+    1,
+    null
+  ],
+  [
+    "destinations",
+    "d2_type",
+    ".dest-type",
+    1,
+    null
+  ],
+  [
+    "destinations",
+    "d2_image",
+    ".dest-card img",
+    1,
+    "src"
+  ],
+  [
+    "destinations",
+    "d2_original",
+    ".dest-card img",
+    1,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d2_source",
+    ".dest-visual",
+    1,
+    "href"
+  ],
+  [
+    "destinations",
+    "d2_map",
+    ".dest-route",
+    1,
+    "href"
+  ],
+  [
+    "destinations",
+    "d2_author",
+    ".dest-credit a:first-of-type",
+    1,
+    null
+  ],
+  [
+    "destinations",
+    "d2_license",
+    ".dest-credit a:nth-of-type(2)",
+    1,
+    null
+  ],
+  [
+    "destinations",
+    "d2_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    1,
+    "href"
+  ],
+  [
+    "destinations",
+    "d3_title",
+    ".dest-card h3",
+    2,
+    null
+  ],
+  [
+    "destinations",
+    "d3_description",
+    ".dest-card p",
+    2,
+    null
+  ],
+  [
+    "destinations",
+    "d3_type",
+    ".dest-type",
+    2,
+    null
+  ],
+  [
+    "destinations",
+    "d3_image",
+    ".dest-card img",
+    2,
+    "src"
+  ],
+  [
+    "destinations",
+    "d3_original",
+    ".dest-card img",
+    2,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d3_source",
+    ".dest-visual",
+    2,
+    "href"
+  ],
+  [
+    "destinations",
+    "d3_map",
+    ".dest-route",
+    2,
+    "href"
+  ],
+  [
+    "destinations",
+    "d3_author",
+    ".dest-credit a:first-of-type",
+    2,
+    null
+  ],
+  [
+    "destinations",
+    "d3_license",
+    ".dest-credit a:nth-of-type(2)",
+    2,
+    null
+  ],
+  [
+    "destinations",
+    "d3_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    2,
+    "href"
+  ],
+  [
+    "destinations",
+    "d4_title",
+    ".dest-card h3",
+    3,
+    null
+  ],
+  [
+    "destinations",
+    "d4_description",
+    ".dest-card p",
+    3,
+    null
+  ],
+  [
+    "destinations",
+    "d4_type",
+    ".dest-type",
+    3,
+    null
+  ],
+  [
+    "destinations",
+    "d4_image",
+    ".dest-card img",
+    3,
+    "src"
+  ],
+  [
+    "destinations",
+    "d4_original",
+    ".dest-card img",
+    3,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d4_source",
+    ".dest-visual",
+    3,
+    "href"
+  ],
+  [
+    "destinations",
+    "d4_map",
+    ".dest-route",
+    3,
+    "href"
+  ],
+  [
+    "destinations",
+    "d4_author",
+    ".dest-credit a:first-of-type",
+    3,
+    null
+  ],
+  [
+    "destinations",
+    "d4_license",
+    ".dest-credit a:nth-of-type(2)",
+    3,
+    null
+  ],
+  [
+    "destinations",
+    "d4_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    3,
+    "href"
+  ],
+  [
+    "destinations",
+    "d5_title",
+    ".dest-card h3",
+    4,
+    null
+  ],
+  [
+    "destinations",
+    "d5_description",
+    ".dest-card p",
+    4,
+    null
+  ],
+  [
+    "destinations",
+    "d5_type",
+    ".dest-type",
+    4,
+    null
+  ],
+  [
+    "destinations",
+    "d5_image",
+    ".dest-card img",
+    4,
+    "src"
+  ],
+  [
+    "destinations",
+    "d5_original",
+    ".dest-card img",
+    4,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d5_source",
+    ".dest-visual",
+    4,
+    "href"
+  ],
+  [
+    "destinations",
+    "d5_map",
+    ".dest-route",
+    4,
+    "href"
+  ],
+  [
+    "destinations",
+    "d5_author",
+    ".dest-credit a:first-of-type",
+    4,
+    null
+  ],
+  [
+    "destinations",
+    "d5_license",
+    ".dest-credit a:nth-of-type(2)",
+    4,
+    null
+  ],
+  [
+    "destinations",
+    "d5_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    4,
+    "href"
+  ],
+  [
+    "destinations",
+    "d6_title",
+    ".dest-card h3",
+    5,
+    null
+  ],
+  [
+    "destinations",
+    "d6_description",
+    ".dest-card p",
+    5,
+    null
+  ],
+  [
+    "destinations",
+    "d6_type",
+    ".dest-type",
+    5,
+    null
+  ],
+  [
+    "destinations",
+    "d6_image",
+    ".dest-card img",
+    5,
+    "src"
+  ],
+  [
+    "destinations",
+    "d6_original",
+    ".dest-card img",
+    5,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d6_source",
+    ".dest-visual",
+    5,
+    "href"
+  ],
+  [
+    "destinations",
+    "d6_map",
+    ".dest-route",
+    5,
+    "href"
+  ],
+  [
+    "destinations",
+    "d6_author",
+    ".dest-credit a:first-of-type",
+    5,
+    null
+  ],
+  [
+    "destinations",
+    "d6_license",
+    ".dest-credit a:nth-of-type(2)",
+    5,
+    null
+  ],
+  [
+    "destinations",
+    "d6_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    5,
+    "href"
+  ],
+  [
+    "destinations",
+    "d7_title",
+    ".dest-card h3",
+    6,
+    null
+  ],
+  [
+    "destinations",
+    "d7_description",
+    ".dest-card p",
+    6,
+    null
+  ],
+  [
+    "destinations",
+    "d7_type",
+    ".dest-type",
+    6,
+    null
+  ],
+  [
+    "destinations",
+    "d7_image",
+    ".dest-card img",
+    6,
+    "src"
+  ],
+  [
+    "destinations",
+    "d7_original",
+    ".dest-card img",
+    6,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d7_source",
+    ".dest-visual",
+    6,
+    "href"
+  ],
+  [
+    "destinations",
+    "d7_map",
+    ".dest-route",
+    6,
+    "href"
+  ],
+  [
+    "destinations",
+    "d7_author",
+    ".dest-credit a:first-of-type",
+    6,
+    null
+  ],
+  [
+    "destinations",
+    "d7_license",
+    ".dest-credit a:nth-of-type(2)",
+    6,
+    null
+  ],
+  [
+    "destinations",
+    "d7_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    6,
+    "href"
+  ],
+  [
+    "destinations",
+    "d8_title",
+    ".dest-card h3",
+    7,
+    null
+  ],
+  [
+    "destinations",
+    "d8_description",
+    ".dest-card p",
+    7,
+    null
+  ],
+  [
+    "destinations",
+    "d8_type",
+    ".dest-type",
+    7,
+    null
+  ],
+  [
+    "destinations",
+    "d8_image",
+    ".dest-card img",
+    7,
+    "src"
+  ],
+  [
+    "destinations",
+    "d8_original",
+    ".dest-card img",
+    7,
+    "data-original"
+  ],
+  [
+    "destinations",
+    "d8_source",
+    ".dest-visual",
+    7,
+    "href"
+  ],
+  [
+    "destinations",
+    "d8_map",
+    ".dest-route",
+    7,
+    "href"
+  ],
+  [
+    "destinations",
+    "d8_author",
+    ".dest-credit a:first-of-type",
+    7,
+    null
+  ],
+  [
+    "destinations",
+    "d8_license",
+    ".dest-credit a:nth-of-type(2)",
+    7,
+    null
+  ],
+  [
+    "destinations",
+    "d8_license_url",
+    ".dest-credit a:nth-of-type(2)",
+    7,
+    "href"
+  ],
+  [
+    "footer",
+    "eyebrow",
+    ".closing .eyebrow",
+    0,
+    null
+  ],
+  [
+    "footer",
+    "heading",
+    ".closing h2",
+    0,
+    null
+  ],
+  [
+    "footer",
+    "description",
+    ".closing p",
+    0,
+    null
+  ],
+  [
+    "footer",
+    "button",
+    ".closing .btn",
+    0,
+    null
+  ]
+]

@@ -1,0 +1,23 @@
+{
+  "eyebrow": "02 / Izby a suity",
+  "heading": "Priestor pre oddych.",
+  "description": "Prírodné materiály, tlmené farby a premyslené detaily. Vyberte si pobyt podľa svojich predstáv.",
+  "forest_name": "Forest Room",
+  "forest_kicker": "01 / Útulnosť pre dvoch",
+  "forest_description": "28 m² · 1–2 hostia · raňajky",
+  "forest_price": 149,
+  "forest_capacity": 2,
+  "forest_image": "/assets/images/forest-room.webp",
+  "peak_name": "Peak Deluxe",
+  "peak_kicker": "02 / Panoramatický výhľad",
+  "peak_description": "36 m² · 1–3 hostia · balkón",
+  "peak_price": 189,
+  "peak_capacity": 3,
+  "peak_image": "/assets/images/peak-deluxe.webp",
+  "suite_name": "Velora Suite",
+  "suite_kicker": "03 / Priestor pre výnimočný pobyt",
+  "suite_description": "58 m² · 1–4 hostia · salónik",
+  "suite_price": 269,
+  "suite_capacity": 4,
+  "suite_image": "/assets/images/lounge.webp"
+}

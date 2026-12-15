@@ -1,0 +1,19 @@
+[build]
+  command = "node scripts/configure-cms.cjs"
+  publish = "."
+[build.environment]
+  NODE_VERSION = "22"
+[[redirects]]
+  from = "/admin"
+  to = "/admin/"
+  status = 301
+  force = true
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/assets/js/content-data.js"
+  [headers.values]
+    Cache-Control = "no-cache"
